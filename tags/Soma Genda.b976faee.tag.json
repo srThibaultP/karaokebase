@@ -5,11 +5,13 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Cameron Lew"
+      "eng": "Soma Genda",
+      "qro": "Genda Soma",
+      "jpn": "源田爽馬"
     },
-    "name": "Cameron Lew",
+    "name": "Soma Genda",
     "repository": "kara.moe",
-    "tid": "8c17b92b-cd84-4d8b-add2-a4af184d609d",
+    "tid": "b976faee-1c39-400d-ad74-2c0b17fc8f6f",
     "types": [
       8
     ]

@@ -5,12 +5,11 @@
   },
   "tag": {
     "i18n": {
-      "jpn": "町屋",
-      "qro": "Machiya"
+      "eng": "Ronnie Vannucci Jr."
     },
-    "name": "Machiya",
+    "name": "Ronnie Vannucci Jr.",
     "repository": "kara.moe",
-    "tid": "eededecd-9ba0-43ce-9080-2d9b5f7ce002",
+    "tid": "e96df45c-1296-42e0-a51e-078b73e0c76c",
     "types": [
       8
     ]

@@ -5,9 +5,11 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Amagami Sisters"
+      "eng": "Amagami Sisters",
+      "jpn": "甘神三姉妹",
+      "qro": "Amagami Sanshimai"
     },
-    "name": "Amagami Sisters",
+    "name": "Amagami Sanshimai",
     "repository": "kara.moe",
     "tid": "fb3fdc58-8452-4e0c-a2e5-9452a4a18807",
     "types": [
