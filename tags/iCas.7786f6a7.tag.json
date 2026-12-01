@@ -5,13 +5,16 @@
   },
   "tag": {
     "i18n": {
-      "eng": "MNEMO"
+      "jpn": "いかす",
+      "qro": "Ikasu",
+      "eng": "iCas"
     },
-    "name": "MNEMO",
+    "name": "iCas",
     "repository": "kara.moe",
-    "tid": "5b4a8d12-205f-443a-93b1-4a1a7ee90579",
+    "tid": "7786f6a7-f094-4447-9a90-d9ab4d76275a",
     "types": [
-      2
+      2,
+      8
     ]
   }
 }
