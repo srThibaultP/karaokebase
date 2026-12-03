@@ -5,13 +5,13 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Myuk"
+      "eng": "Futari Solo Camp"
     },
-    "name": "Myuk",
+    "name": "Futari Solo Camp",
     "repository": "kara.moe",
-    "tid": "57fcc79a-5a12-4528-8a9c-5d5e568ccf3d",
+    "tid": "c29c1b10-5efa-4a5b-91cc-3fa9a4aaa5e2",
     "types": [
-      2
+      1
     ]
   }
 }

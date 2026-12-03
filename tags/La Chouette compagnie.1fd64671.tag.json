@@ -5,13 +5,13 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Toshihiko Takamizawa"
+      "eng": "La Chouette compagnie"
     },
-    "name": "Toshihiko Takamizawa",
+    "name": "La Chouette compagnie",
     "repository": "kara.moe",
-    "tid": "c874d0b4-28bf-4981-8584-1b1178702b0d",
+    "tid": "1fd64671-9202-429d-8514-b7e0cd949cb9",
     "types": [
-      2
+      4
     ]
   }
 }

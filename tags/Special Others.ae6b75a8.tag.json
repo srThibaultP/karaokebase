@@ -5,14 +5,14 @@
   },
   "tag": {
     "i18n": {
-      "jpn": "小玉 ひかり",
-      "qro": "Kodama Hikari"
+      "eng": "SPECIAL OTHERS"
     },
-    "name": "Kodama Hikari",
+    "name": "SPECIAL OTHERS",
     "repository": "kara.moe",
-    "tid": "2b05d796-3fce-4e8e-bd2e-2b27db82baac",
+    "tid": "ae6b75a8-8744-43e7-92d9-a9d3267c7dc0",
     "types": [
-      2
+      17,
+      8
     ]
   }
 }

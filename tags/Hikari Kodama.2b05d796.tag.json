@@ -5,11 +5,13 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Hikari Kodama"
+      "eng": "Hikari Kodama",
+      "jpn": "小玉 ひかり",
+      "qro": "Kodama Hikari"
     },
     "name": "Hikari Kodama",
     "repository": "kara.moe",
-    "tid": "3a4ece90-b16e-4236-86be-37c8cc940242",
+    "tid": "2b05d796-3fce-4e8e-bd2e-2b27db82baac",
     "types": [
       2,
       8
