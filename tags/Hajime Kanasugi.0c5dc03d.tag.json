@@ -5,9 +5,11 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Kanasugi Hajime"
+      "eng": "Hajime Kanasugi",
+      "qro": "Kanasugi Hajime",
+      "jpn": "金杉 肇"
     },
-    "name": "Kanasugi Hajime",
+    "name": "Hajime Kanasugi",
     "repository": "kara.moe",
     "tid": "0c5dc03d-115c-4a33-b091-4cf37aef7ffa",
     "types": [
