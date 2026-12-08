@@ -5,15 +5,13 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Aika Oono",
-      "jpn": "大野 愛果",
-      "qro": "Ohno Aika"
+      "eng": "Friends: Mononoke Shima no Naki"
     },
-    "name": "Ohno Aika",
+    "name": "Friends: Mononoke Shima no Naki",
     "repository": "kara.moe",
-    "tid": "b1434c09-95a9-4947-8268-e554f44e2c28",
+    "tid": "7b9c1fff-b08e-4300-bbbc-1c80cfc2bee1",
     "types": [
-      8
+      1
     ]
   }
 }
