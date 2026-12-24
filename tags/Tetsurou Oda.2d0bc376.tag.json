@@ -6,18 +6,20 @@
   "tag": {
     "aliases": [
       "TETSU",
-      "Tetsurou",
-      "Eddy Blues"
+      "Eddy Blues",
+      "Tetsurou"
     ],
     "i18n": {
-      "qro": "Tetsurô Oda",
-      "jpn": "織田哲郎"
+      "eng": "Tetsurô Oda",
+      "jpn": "織田哲郎",
+      "qro": "Oda Tetsurô"
     },
     "name": "Tetsurô Oda",
     "repository": "kara.moe",
-    "tid": "44251328-d0ff-4afe-bc5f-0d022e9f030c",
+    "tid": "2d0bc376-ec34-4ce4-b38a-5e1603ba41c7",
     "types": [
-      2
+      2,
+      8
     ]
   }
 }
