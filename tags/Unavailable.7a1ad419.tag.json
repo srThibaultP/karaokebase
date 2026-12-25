@@ -25,7 +25,7 @@
       "jpn": "利用不可"
     },
     "name": "Unavailable",
-    "noLiveDownload": true,
+    "noLiveDownload": false,
     "priority": -2,
     "repository": "kara.moe",
     "tid": "7a1ad419-4001-484a-bd9c-d3e04bf54529",

@@ -8,7 +8,7 @@
       "eng": "+eRa+"
     },
     "name": "+eRa+",
-    "noLiveDownload": true,
+    "noLiveDownload": false,
     "repository": "kara.moe",
     "tid": "5b44a67b-ff75-4a73-85f6-14d0b152e7bd",
     "types": [

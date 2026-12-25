@@ -5,9 +5,9 @@
 # visitor as soon as any of a kara's tags carries "noLiveDownload": true.
 # Upstream sets that flag on the Asia / West / Non-Latin *collections* (licensing
 # on kara.moe's own public site). On this instance we want the public to be able
-# to watch anything that has a hardsub, so we clear the flag on those three
-# collection tags. Everything else (Unavailable, Boku no Pico, +eRa+, ...) is
-# left untouched.
+# to watch anything that has a hardsub, so we clear the flag on those
+# collection tags, plus +eRa+ and Unavailable. Everything else (Boku no Pico,
+# ...) is left untouched.
 #
 # Idempotent: safe to run repeatedly. Re-run by the sync-upstream workflow after
 # every merge from upstream.
@@ -18,6 +18,8 @@ OVERRIDES=(
   "tags/Asia.dbcf2c22.tag.json"       # collection "Asia"
   "tags/West.efe171c0.tag.json"       # collection "West"
   "tags/Non-Latin.f2462778.tag.json"  # collection "Non-Latin"
+  "tags/Plus eRa Plus.5b44a67b.tag.json"  # "+eRa+"
+  "tags/Unavailable.7a1ad419.tag.json"    # "Unavailable"
 )
 
 for f in "${OVERRIDES[@]}"; do

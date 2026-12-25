@@ -8,7 +8,8 @@ private Karaoke Mugen Server instance.
 
 Only the local overrides in [`.github/overrides.sh`](.github/overrides.sh):
 `"noLiveDownload"` is cleared on the **Asia**, **West** and **Non-Latin**
-collection tags so that non-admin visitors can play those karas in the browser.
+collection tags, and on the **+eRa+** and **Unavailable** tags, so that
+non-admin visitors can play those karas in the browser.
 
 ## How it stays in sync
 
