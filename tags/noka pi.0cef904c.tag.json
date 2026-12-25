@@ -4,14 +4,17 @@
     "version": 1
   },
   "tag": {
+    "aliases": [
+      "@krms_n"
+    ],
     "i18n": {
-      "eng": "Kayoko"
+      "eng": "noka pi"
     },
-    "name": "Kayoko",
+    "name": "noka pi",
     "repository": "kara.moe",
-    "tid": "bdd16538-894b-400f-b85d-45b591b29d3c",
+    "tid": "0cef904c-44aa-4c9e-b6c8-773343692fc8",
     "types": [
-      8
+      4
     ]
   }
 }

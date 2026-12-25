@@ -4,14 +4,17 @@
     "version": 1
   },
   "tag": {
+    "aliases": [
+      "@yuki38rinkun"
+    ],
     "i18n": {
-      "eng": "Amamiya Iori"
+      "eng": "yuu."
     },
-    "name": "Amamiya Iori",
+    "name": "yuu.",
     "repository": "kara.moe",
-    "tid": "bd55e82a-52a5-4fe7-bbdf-b34ea53429a6",
+    "tid": "f38e585c-7445-4c5c-8cac-9a08e8c2b389",
     "types": [
-      2
+      4
     ]
   }
 }
