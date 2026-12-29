@@ -5,13 +5,13 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Dohee"
+      "eng": "access"
     },
-    "name": "Dohee",
+    "name": "access",
     "repository": "kara.moe",
-    "tid": "096568cc-0c04-4c7c-a47b-666b19402346",
+    "tid": "d6e20df5-629e-4311-ace1-175551b25881",
     "types": [
-      8
+      17
     ]
   }
 }

@@ -5,13 +5,13 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Shimajirou"
+      "eng": "BCNO"
     },
-    "name": "Shimajirou",
+    "name": "BCNO",
     "repository": "kara.moe",
-    "tid": "8e27e442-aab1-4c03-b514-395727b5bbda",
+    "tid": "ce6cffe2-29ac-4324-883e-1f422b21b24b",
     "types": [
-      18
+      8
     ]
   }
 }
