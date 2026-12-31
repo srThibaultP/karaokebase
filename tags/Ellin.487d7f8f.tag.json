@@ -4,16 +4,13 @@
     "version": 1
   },
   "tag": {
-    "aliases": [
-      "Kokona Kato",
-      "加藤ここな"
-    ],
     "i18n": {
-      "eng": "COCONA"
+      "eng": "Ellin",
+      "kor": "엘링"
     },
-    "name": "COCONA",
+    "name": "Ellin",
     "repository": "kara.moe",
-    "tid": "6f062e54-e8da-4f87-9b78-3e534e158e84",
+    "tid": "487d7f8f-25f1-48cd-bb0f-7adbf29ac222",
     "types": [
       2
     ]

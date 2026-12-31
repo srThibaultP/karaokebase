@@ -5,15 +5,17 @@
   },
   "tag": {
     "aliases": [
-      "Sakia Kimura",
-      "木村咲愛"
+      "DJ KOO",
+      "髙瀨 浩一",
+      "Koichi Takase"
     ],
     "i18n": {
-      "eng": "SAKIA"
+      "eng": "DJ KOO",
+      "jpn": "DJ KOO"
     },
-    "name": "SAKIA",
+    "name": "DJ KOO",
     "repository": "kara.moe",
-    "tid": "75a264d0-8b82-470c-8ee2-918660c351a3",
+    "tid": "998eeb51-2050-47b9-b8ed-3da480ba49a1",
     "types": [
       2
     ]

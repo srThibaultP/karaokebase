@@ -5,13 +5,13 @@
   },
   "tag": {
     "i18n": {
-      "eng": "Motsu"
+      "eng": "Mother Ninja"
     },
-    "name": "Motsu",
+    "name": "Mother Ninja",
     "repository": "kara.moe",
-    "tid": "ee145b2c-9853-4fca-b40e-ff7a4e9c88de",
+    "tid": "f9b80241-579c-406b-a5b2-11a7f5c2aa09",
     "types": [
-      2
+      17
     ]
   }
 }

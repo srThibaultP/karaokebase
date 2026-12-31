@@ -4,12 +4,16 @@
     "version": 1
   },
   "tag": {
+    "aliases": [
+      "Kokona Kato",
+      "加藤ここな"
+    ],
     "i18n": {
-      "eng": "DJ KOO & MOTSU"
+      "eng": "COCONA"
     },
-    "name": "DJ KOO & MOTSU",
+    "name": "COCONA (METALVERSE)",
     "repository": "kara.moe",
-    "tid": "998eeb51-2050-47b9-b8ed-3da480ba49a1",
+    "tid": "6f062e54-e8da-4f87-9b78-3e534e158e84",
     "types": [
       2
     ]
